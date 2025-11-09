@@ -1,0 +1,33 @@
+GET http://localhost:5037/games
+
+###
+
+GET http://localhost:5037/games/5
+
+
+###
+POST http://localhost:5037/games
+Content-Type: application/json
+
+{
+  "Name": "The Witcher 3",
+  "GenreId": 5 ,
+  "Price": 59,
+  "ReleaseDate": "2017-05-21"
+}
+
+
+###
+PUT http://localhost:5037/games/19
+Content-Type: application/json
+
+{
+  "name": "Death Stranding 2",
+  "genreId": 3,
+  "price": 60.00,
+  "releaseDate": "2019-05-21"
+}
+
+###
+
+DELETE http://localhost:5037/games/19
